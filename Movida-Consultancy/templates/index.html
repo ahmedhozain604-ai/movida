@@ -1,0 +1,364 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-xl-7">
+        <span class="hero-badge" data-aos="fade-up" data-i18n="hero.badge">
+          <i class="fa-solid fa-globe"></i> Your Journey, Our Expertise
+        </span>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100" data-i18n="hero.title">
+          Your Trusted <span class="text-gold">Visa</span> Partner
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200" data-i18n="hero.subtitle">
+          We provide professional visa consultation and application assistance for
+          individuals and businesses. Our mission is to make your travel experience
+          smooth, secure and stress-free.
+        </p>
+        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+          <a href="#contact" class="btn btn-gold" data-i18n="btn.get_consultation">Get Free Consultation</a>
+          <a href="#contact" class="btn btn-outline-light-custom" data-i18n="btn.contact_us">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="row hero-stats-row" data-aos="fade-up" data-aos-delay="400">
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h3 class="stat-number" data-count="500">0</h3>
+          <p class="stat-label" data-i18n="stats.happy_clients">Happy Clients</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h3 class="stat-number" data-count="98">0</h3>
+          <p class="stat-label" data-i18n="stats.success_rate">Success Rate</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h3 class="stat-number-static">24/7</h3>
+          <p class="stat-label" data-i18n="stats.support">Support</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h3 class="stat-number" data-count="100">0</h3>
+          <p class="stat-label" data-i18n="stats.professional_service">Professional Service</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="about-section section-padding">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="section-badge" data-i18n="about.badge">About Us</span>
+        <h2 class="section-title" data-i18n="about.title">About Movida Consultancy</h2>
+        <p class="section-text" data-i18n="about.text1">
+          Movida Consultancy is a trusted visa consultation company dedicated to
+          helping travelers achieve their international goals.
+        </p>
+        <p class="section-text" data-i18n="about.text2">
+          Our experienced team provides professional guidance throughout every step
+          of the visa application process with transparency, efficiency, and
+          personalized support.
+        </p>
+        <ul class="about-checklist">
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.check1">Licensed &amp; experienced visa consultants</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.check2">Transparent process, no hidden fees</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.check3">Personalized support from start to finish</span></li>
+        </ul>
+        <a href="#contact" class="btn btn-navy mt-3" data-i18n="btn.book_consultation">Book a Consultation</a>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="about-image-wrap">
+          <img src="{{ url_for('static', filename='images/hero.jpg') }}" loading="lazy" alt="Movida Consultancy — visa and travel services" class="about-image">
+          <div class="about-badge-card">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <h4>10+ Years</h4>
+              <p>Combined Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section id="why-us" class="why-us-section section-padding bg-light-gray">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-badge" data-i18n="why_us.section_title">Our Advantages</span>
+      <h2 class="section-title" data-i18n="why_us.section_title">Why Choose Us</h2>
+      <p class="section-subtitle mx-auto" data-i18n="why_us.subtitle">
+        Everything we do is built around one goal — your successful visa journey.
+      </p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h4 data-i18n="feature1.title">Professional Consultation</h4>
+          <p data-i18n="feature1.desc">Personalized guidance from experienced consultants tailored to your specific case.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h4 data-i18n="feature2.title">Fast Processing</h4>
+          <p data-i18n="feature2.desc">Streamlined procedures that save you time without compromising accuracy.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4 data-i18n="feature3.title">Trusted Experts</h4>
+          <p data-i18n="feature3.desc">A dedicated team with deep knowledge of embassy requirements and regulations.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h4 data-i18n="feature4.title">Customer Satisfaction</h4>
+          <p data-i18n="feature4.desc">Transparent communication and dedicated support at every stage of your journey.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OUR PROCESS ===================== -->
+<section id="process" class="process-section section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-badge" data-i18n="process.badge">How It Works</span>
+      <h2 class="section-title" data-i18n="process.title">Our Process</h2>
+      <p class="section-subtitle mx-auto" data-i18n="process.subtitle">
+        A simple, guided path from your first message to visa in hand.
+      </p>
+    </div>
+    <div class="process-track">
+      <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+        <div class="process-number">01</div>
+        <div class="process-icon"><i class="fa-solid fa-comments"></i></div>
+        <h4 data-i18n="process.step1.title">Contact Us</h4>
+        <p data-i18n="process.step1.desc">Reach out via form, phone or WhatsApp to share your visa needs.</p>
+      </div>
+      <div class="process-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+        <div class="process-number">02</div>
+        <div class="process-icon"><i class="fa-solid fa-file-lines"></i></div>
+        <h4 data-i18n="process.step2.title">Document Review</h4>
+        <p data-i18n="process.step2.desc">Our experts review and organize your documents for accuracy.</p>
+      </div>
+      <div class="process-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+        <div class="process-number">03</div>
+        <div class="process-icon"><i class="fa-solid fa-passport"></i></div>
+        <h4 data-i18n="process.step3.title">Visa Processing</h4>
+        <p data-i18n="process.step3.desc">We submit and track your application with the relevant authorities.</p>
+      </div>
+      <div class="process-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+        <div class="process-number">04</div>
+        <div class="process-icon"><i class="fa-solid fa-plane-departure"></i></div>
+        <h4 data-i18n="process.step4.title">Receive Your Visa</h4>
+        <p data-i18n="process.step4.desc">Get your approved visa and travel with complete confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="faq-section section-padding bg-light-gray">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-badge" data-i18n="faq.badge">FAQ</span>
+          <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion" id="faqAccordion" data-aos="fade-up">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" data-i18n="faq.q1.q">
+                How long does the visa process take?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" data-i18n="faq.q1.a">
+                Processing times vary depending on the visa type and destination country,
+                typically ranging from a few days to several weeks. We provide an
+                estimated timeline during your initial consultation.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" data-i18n="faq.q2.q">
+                What documents are required?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" data-i18n="faq.q2.a">
+                Requirements differ by visa category, but generally include a valid
+                passport, application forms, photographs, proof of funds, and
+                supporting documents. Our team gives you a personalized checklist.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" data-i18n="faq.q3.q">
+                How can I contact you?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" data-i18n="faq.q3.a">
+                You can reach us through the contact form on this page, via WhatsApp
+                at {{ company.phone_display }}, or through our social media channels.
+                Our team responds promptly to all inquiries.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" data-i18n="faq.q4.q">
+                Do you help first-time applicants?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" data-i18n="faq.q4.a">
+                Absolutely. We specialize in guiding first-time applicants through
+                every step of the process, explaining requirements clearly and
+                ensuring your application is complete and accurate.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="contact-section section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-badge" data-i18n="contact.badge">Get In Touch</span>
+      <h2 class="section-title" data-i18n="contact.title">Contact Us</h2>
+      <p class="section-subtitle mx-auto" data-i18n="contact.subtitle">
+        Ready to start your visa journey? Reach out and our team will guide you
+        through every step.
+      </p>
+    </div>
+
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="contact-info-card">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h5 data-i18n="contact.info.address_label">Our Address</h5>
+              {% for line in company.address_lines %}
+              <p class="mb-0">{{ line }}</p>
+              {% endfor %}
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <h5 data-i18n="contact.info.whatsapp_label">WhatsApp</h5>
+              <p class="mb-0"><a href="https://wa.me/{{ company.whatsapp }}">{{ company.phone_display }}</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h5 data-i18n="contact.info.email_label">Email</h5>
+              <p class="mb-0"><a href="mailto:{{ company.email }}">{{ company.email }}</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa-solid fa-share-nodes"></i></div>
+            <div>
+              <h5 data-i18n="contact.info.follow_us">Follow Us</h5>
+              <div class="social-icons social-icons-dark">
+                <a href="{{ company.facebook }}" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="{{ company.instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="{{ company.tiktok }}" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7" data-aos="fade-left">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label" data-i18n="form.name">Full Name</label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Your full name" required minlength="2">
+              <div class="invalid-feedback" id="nameError"></div>
+            </div>
+            <div class="col-md-6">
+                <label for="email" class="form-label" data-i18n="form.email">Email Address</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
+              <div class="invalid-feedback" id="emailError"></div>
+            </div>
+            <div class="col-md-6">
+                <label for="phone" class="form-label" data-i18n="form.phone">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" name="phone" placeholder="+20 1X XXXXXXXX" required minlength="6">
+              <div class="invalid-feedback" id="phoneError"></div>
+            </div>
+            <div class="col-md-6">
+                <label for="visa-type" class="form-label" data-i18n="form.visa_type">Visa Type (optional)</label>
+                <input type="text" class="form-control" id="visa-type" name="visa_type" placeholder="e.g. Tourist, Work, Study">
+            </div>
+            <div class="col-12">
+                <label for="message" class="form-label" data-i18n="form.message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about your visa needs..." required minlength="10"></textarea>
+              <div class="invalid-feedback" id="messageError"></div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-gold w-100" id="submitBtn">
+                  <span class="btn-text" data-i18n="form.send">Send Message</span>
+                <span class="btn-spinner d-none"><i class="fa-solid fa-spinner fa-spin"></i></span>
+              </button>
+            </div>
+          </div>
+
+          <div id="formAlert" class="form-alert d-none mt-3" role="alert"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MAP ===================== -->
+<section class="map-section">
+  <iframe
+    src="https://www.google.com/maps?q=4%20Mabrouk%20Street%2C%20Al-Zaitoun%2C%20Cairo%2C%20Egypt&output=embed"
+    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade" title="Movida Consultancy location">
+  </iframe>
+</section>
+
+{% endblock %}
